@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- phone extras: colour of the phone's top bar, and a nice name if she adds it to her home screen -->
+  <meta name="theme-color" id="themeColor" content="#f4ecfd">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="For Nusaiba">
+  <meta name="format-detection" content="telephone=no">
+  <title>For Nusaiba 💜</title>
+  <!-- the little flower icon on the browser tab, and on her home screen if she saves it -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%237b3fc4'/%3E%3Cg fill='%23ffd1e8' stroke='%237b3fc4' stroke-width='2.5'%3E%3Ccircle cx='32' cy='18.5' r='10.5'/%3E%3Ccircle cx='44.8' cy='27.8' r='10.5'/%3E%3Ccircle cx='39.9' cy='42.9' r='10.5'/%3E%3Ccircle cx='24.1' cy='42.9' r='10.5'/%3E%3Ccircle cx='19.2' cy='27.8' r='10.5'/%3E%3C/g%3E%3Ccircle cx='32' cy='32' r='8' fill='%23ffd36b'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="data:image/png;base64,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">
+  <!-- what shows when the link is shared in a text -->
+  <meta property="og:title" content="For Nusaiba 💜">
+  <meta property="og:description" content="A little something for you. Open me!">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Great+Vibes&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+
+
+/* =====================================================================
+   STYLE  —  colours, sizes and animations
+   ===================================================================== */
+
+
+/* Colours and fonts used everywhere */
+
+:root {
+  --paper:  #f4ecfd;   /* lilac page background (pages 1 and 2) */
+  --ink:    #3b1a5e;   /* dark purple text */
+  --purple: #7b3fc4;   /* buttons */
+  --soft:   #86689f;   /* small text */
+}
+
+* { box-sizing: border-box; min-width: 0; }
+
+html { background: var(--paper); -webkit-text-size-adjust: 100%; }
+html:has(body.night) { background: #08061c; }
+
+body {
+  margin: 0;
+  font: 16px/1.5 Fredoka, system-ui, sans-serif;
+  color: var(--ink);
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;   
+}
+
+/* the background sits on its own layer so it stays still on her android too */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(circle at 50% 35%, #fff 0%, var(--paper) 60%, #e6d6fa 100%);
+}
+
+/* the gift page: a purple night sky */
+body.night::before {
+  background:
+    radial-gradient(ellipse 90% 45% at 50% 105%, #5c2f86 0%, #2e1a5a 45%, transparent 75%),
+    linear-gradient(#08061c, #151036 50%, #271852);
+}
+
+
+/* Pages (only the one with class "on" shows) */
+.page {
+  display: none;
+  min-height: 100vh;
+  min-height: 100svh;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  /* extra space for the notch and home bar on her android */
+  padding: max(24px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(32px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  position: relative;
+}
+#page3 { z-index: 1; }   /* gift page sits above the fireworks */
+.page.on { display: flex; animation: pop-in 0.5s ease-out; }
+@keyframes pop-in { from { opacity: 0; transform: scale(0.95); } }
+
+
+/* Cats design */
+.cat-box { position: relative; width: min(250px, 62vw); aspect-ratio: 200 / 190; }
+.cat, .cat-picture { width: 100%; height: 100%; display: block; overflow: visible; object-fit: contain; }
+.cat { animation: bob 1.1s ease-in-out infinite alternate; }
+.cat-media { display: contents; }
+.cat-picture { position: relative; z-index: 1; }
+.cat-picture.blend { mix-blend-mode: multiply; }   /* white backgrounds melt into the page */
+@keyframes bob { to { transform: translateY(-6px); } }
+
+/* little flowers floating around the cats */
+.doodle { position: absolute; width: 19%; aspect-ratio: 1; animation: bob 2.2s ease-in-out infinite alternate; }
+
+/* cat 1: tongue wags left and right  (speed: 0.3s) */
+.tongue { transform-box: view-box; transform-origin: 100px 121px; animation: wag 0.3s ease-in-out infinite alternate; }
+@keyframes wag { from { transform: rotate(-24deg); } to { transform: rotate(24deg); } }
+
+/* cat 2: mouth pops open and shut  (speed: 1.1s) */
+.mouth { transform-box: view-box; transform-origin: 100px 106px; animation: mouth-pop 1.1s steps(1) infinite; }
+@keyframes mouth-pop {
+  0%  { transform: scaleY(0.02); }
+  25% { transform: scaleY(1); }
+  50% { transform: scaleY(0.02); }
+  62% { transform: scaleY(1); }
+  80% { transform: scaleY(0.02); }
+}
+
+/* cat 2: normal eyes, or big begging eyes after the 2nd no */
+.begging-eyes, .begging .normal-eyes { display: none; }
+.begging .begging-eyes { display: inline; }
+
+
+/*  Words */
+h1 { font-weight: 700; font-size: clamp(36px, 9vw, 58px); line-height: 1.05; margin: 16px 0 6px; text-wrap: balance; }
+.small { margin: 0; font-size: clamp(18px, 4.6vw, 23px); color: var(--soft); font-weight: 500; }
+
+
+/*  Buttons  */
+.choices { display: flex; gap: 30px; margin-top: 28px; align-items: flex-end; }
+.choice  { display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 15px; color: var(--soft); font-weight: 500; }
+
+.round-btn {
+  width: 70px; height: 70px;
+  border-radius: 50%;
+  border: 3px solid var(--purple);
+  display: grid; place-items: center;
+  padding: 0;
+  cursor: pointer;
+  touch-action: manipulation;   /* phones: taps react instantly, no double-tap zoom */
+  user-select: none; -webkit-user-select: none;
+  transition: width 0.45s cubic-bezier(0.3, 1.6, 0.5, 1), height 0.45s cubic-bezier(0.3, 1.6, 0.5, 1);   /* the bouncy grow */
+}
+.choice, #art, .cat-box { user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }   /* no copy/save pop-ups on long press */
+.round-btn svg { width: 44%; height: 44%; fill: none; stroke: currentColor; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.round-btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+
+#noBtn  { background: #fff; color: var(--purple); }
+@media (hover: hover) { #noBtn:hover { animation: shake 0.4s; } }   /* mouse only */
+#yesBtn, #backBtn { background: var(--purple); color: #fff; box-shadow: 0 10px 24px -10px var(--purple); }
+#backBtn { margin-top: 28px; }
+@keyframes shake { 25% { rotate: -12deg; } 75% { rotate: 12deg; } }
+
+/* the runaway No button (after the last "no") — 0.28s = how fast it jumps so she can't click no  */
+.choice.running { position: fixed; z-index: 5; transition: left 0.28s cubic-bezier(0.3, 1.4, 0.5, 1), top 0.28s cubic-bezier(0.3, 1.4, 0.5, 1); }
+
+
+/* The gift page (The idea was the virual flowers and she can always have with her... composed on her favorite) */
+#fireworks { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; display: none; }
+.night #fireworks { display: block; }
+
+.gift-title {
+  font: 400 clamp(48px, 11vw, 86px)/1 "Great Vibes", cursive;
+  color: #fff;
+  text-shadow: 0 0 6px #fff, 0 0 18px #d9c2ff, 0 0 40px #a77fe6;   /* the glow */
+  margin: 0 0 4px;
+}
+
+/* the 3D bouquet (the message "Happy Birthday Nusaiba will compose the bouqet)*/
+.stage { width: min(620px, 94vw, calc(62vh / 1.12)); }
+#art {
+  width: 100%;
+  display: block;
+  touch-action: none;   
+  cursor: grab;
+  filter: drop-shadow(0 0 7px rgba(200, 160, 255, 0.5));   
+}
+#art:active { cursor: grabbing; }
+.hint { margin: 4px 0 0; font-size: 13px; color: #a990cf; }
+
+/* the typed birthday note */
+#note { font: 400 15px/1.65 "Space Mono", monospace; color: #dccbf7; max-width: 32em; min-height: 5em; margin: 12px 0 0; }
+#note::after { content: "▍"; animation: blink 1s steps(1) infinite; color: #c9a6f5; }
+@keyframes blink { 50% { opacity: 0; } }
+
+.again {
+  margin-top: 12px;
+  font: 500 16px Fredoka, sans-serif;
+  min-height: 44px; padding: 0 22px;
+  border-radius: 999px;
+  border: 1.5px solid #c9a6f5;
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  cursor: pointer;
+}
+.again:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
+
+/* People who turn off motion on their phone  */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+  </style>
+</head>
+<body>
+
+<!--
+  HOW THIS FILE IS ORGANISED (top to bottom)
+    STYLE         (in the <head>)   colours, sizes, animations
+    PAGE 1, 2, 3  (below)           what's on each page; cat parts are labelled
+    SETTINGS      her name, all messages, colours, the flower list 
+    FIREWORKS     the fireworks
+    3D BOUQUET    the 3D letter bouquet
+    GAME          the yes/no game and what happens on "yes"
+-->
+
+<!-- the little flower doodle used around the cats -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="doodle" viewBox="-12 -12 24 24">
+    <circle cy="-6" r="5"/><circle cx="5.7" cy="-1.9" r="5"/><circle cx="3.5" cy="4.9" r="5"/>
+    <circle cx="-3.5" cy="4.9" r="5"/><circle cx="-5.7" cy="-1.9" r="5"/><circle r="3.6" fill="#fff4b8"/>
+  </symbol>
+</svg>
+
+
+<!-- PAGE 1: "Hey Nusaiba!!!" -->
+<section class="page on" id="page1">
+  <div class="cat-box">
+    <svg class="doodle" style="left:-6%; top:6%;  fill:#c9a6f5"><use href="#doodle"/></svg>
+    <svg class="doodle" style="left:38%; top:-14%; fill:#f7a8c8; animation-delay:.6s"><use href="#doodle"/></svg>
+    <svg class="doodle" style="right:-6%; top:8%; fill:#9fb8ff; animation-delay:1.1s"><use href="#doodle"/></svg>
+
+    <!-- CAT 1: wags its tongue -->
+    <svg class="cat" id="cat1" viewBox="0 0 200 190" role="img" aria-label="A cheeky cat wagging its tongue">
+      <!-- head -->     <path d="M26 190C14 140 16 82 40 62L44 18L84 46C95 43 105 43 116 46L156 18L160 62C184 82 186 140 174 190Z" fill="#fff" stroke="#2b1840" stroke-width="5" stroke-linejoin="round"/>
+      <!-- ears -->     <path d="M52 34L56 58L75 48Z M148 34L144 58L125 48Z" fill="#f6c6dc"/>
+      <!-- eyebrows --> <path d="M58 78L82 87 M142 78L118 87" stroke="#2b1840" stroke-width="5" stroke-linecap="round"/>
+      <!-- eyes -->     <ellipse cx="72" cy="99" rx="9" ry="10" fill="#2b1840"/><ellipse cx="128" cy="99" rx="9" ry="10" fill="#2b1840"/>
+                        <circle cx="75" cy="95" r="3" fill="#fff"/><circle cx="131" cy="95" r="3" fill="#fff"/>
+      <!-- blush -->    <ellipse cx="50" cy="120" rx="12" ry="7" fill="#d9b8ff"/><ellipse cx="150" cy="120" rx="12" ry="7" fill="#d9b8ff"/>
+      <!-- whiskers --> <path d="M30 110L52 112 M30 122L52 118 M170 110L148 112 M170 122L148 118" stroke="#2b1840" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- mouth -->    <path d="M78 112Q100 146 122 112Q100 121 78 112Z" fill="#4a1630" stroke="#2b1840" stroke-width="4" stroke-linejoin="round"/>
+      <!-- tongue (wiggles) -->
+      <g class="tongue">
+        <path d="M90 119Q85 153 100 155Q115 153 110 119Z" fill="#ff7fb0" stroke="#2b1840" stroke-width="3.5" stroke-linejoin="round"/>
+        <path d="M100 126V145" stroke="#e0558f" stroke-width="2.5" stroke-linecap="round"/>
+      </g>
+    </svg>
+  </div>
+
+  <h1 id="hey">Hey!</h1>
+  <p class="small">Wanna see your gift?</p>
+
+  <div class="choices">
+    <div class="choice" id="noChoice">
+      <button class="round-btn" id="noBtn" type="button" aria-label="No"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      nope
+    </div>
+    <div class="choice">
+      <button class="round-btn" id="yesBtn" type="button" aria-label="Yes"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></svg></button>
+      yes!
+    </div>
+  </div>
+</section>
+
+
+<!--  PAGE 2: "Are you sure?" -->
+<section class="page" id="page2">
+  <div class="cat-box">
+    <svg class="doodle" style="left:-4%; top:4%;  fill:#f7a8c8"><use href="#doodle"/></svg>
+    <svg class="doodle" style="right:-4%; top:4%; fill:#c9a6f5; animation-delay:.8s"><use href="#doodle"/></svg>
+
+    <!-- CAT 2: mouth pops open and shut -->
+    <svg class="cat" id="cat2" viewBox="0 0 200 190" role="img" aria-label="A cat opening and closing its mouth">
+      <!-- head -->   <path d="M26 190C14 140 16 82 40 62L44 18L84 46C95 43 105 43 116 46L156 18L160 62C184 82 186 140 174 190Z" fill="#fff" stroke="#2b1840" stroke-width="5" stroke-linejoin="round"/>
+      <!-- ears -->   <path d="M52 34L56 58L75 48Z M148 34L144 58L125 48Z" fill="#f6c6dc"/>
+      <!-- normal eyes (1st no) -->
+      <g class="normal-eyes">
+        <ellipse cx="70" cy="92" rx="7" ry="8" fill="#2b1840"/><ellipse cx="130" cy="92" rx="7" ry="8" fill="#2b1840"/>
+        <circle cx="72" cy="89" r="2.4" fill="#fff"/><circle cx="132" cy="89" r="2.4" fill="#fff"/>
+      </g>
+      <!-- big begging eyes + tear (2nd and 3rd no) -->
+      <g class="begging-eyes">
+        <circle cx="68" cy="92" r="15" fill="#2b1840"/><circle cx="132" cy="92" r="15" fill="#2b1840"/>
+        <circle cx="73" cy="86" r="5.5" fill="#fff"/><circle cx="137" cy="86" r="5.5" fill="#fff"/>
+        <circle cx="63" cy="98" r="2.6" fill="#fff"/><circle cx="127" cy="98" r="2.6" fill="#fff"/>
+        <path d="M50 108q-6 10 0 14q6-4 0-14Z" fill="#9fd3ff"/>
+      </g>
+      <!-- blush -->  <ellipse cx="46" cy="116" rx="12" ry="7" fill="#d9b8ff"/><ellipse cx="154" cy="116" rx="12" ry="7" fill="#d9b8ff"/>
+      <!-- closed mouth "w" --> <path d="M86 112Q93 120 100 112Q107 120 114 112" fill="none" stroke="#2b1840" stroke-width="4" stroke-linecap="round"/>
+      <!-- open mouth (pops) -->
+      <g class="mouth">
+        <ellipse cx="100" cy="132" rx="27" ry="27" fill="#3a0f24" stroke="#2b1840" stroke-width="4"/>
+        <ellipse cx="100" cy="147" rx="15" ry="8" fill="#e86a9a"/>
+      </g>
+    </svg>
+    <div id="cat2media" class="cat-media"></div>
+  </div>
+
+  <h1 id="sureTitle">Are you sure?</h1>
+  <p class="small" id="sureSmall">It's very pretty…</p>
+  <button class="round-btn" id="backBtn" type="button" aria-label="Go back"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+</section>
+
+
+<!--  PAGE 3: the gift  -->
+<canvas id="fireworks" aria-hidden="true"></canvas>
+
+<section class="page" id="page3">
+  <h1 class="gift-title" id="giftTitle">Happy Birthday</h1>
+  <div class="stage" id="stage">
+    <canvas id="art" role="img" aria-label="A 3D purple bouquet of roses, peonies and lilies drawn in letters. Drag to spin it."></canvas>
+  </div>
+  <p class="hint">Drag the bouquet to spin it</p>
+  <p id="note" aria-live="polite"></p>
+  <button class="again" id="againBtn" type="button">Play it again</button>
+</section>
+
+
+<!-- ===================== THE CODE ===================== -->
+
+<script>
+// =====================================================================
+//  SETTINGS  —  change anything in this file. Nothing else needs editing.
+// =====================================================================
+
+const SETTINGS = {
+
+  // ----- Her name (shows as "Hey Nusaiba!!!") -----
+  name: 'Nusaiba',
+
+  // ----- What the cat says each time she presses "no" -----
+  // After the last one, the No button starts running away.
+  noMessages: [
+    { title: 'Are you sure?',                 small: 'It’s very pretty…' },
+    { title: 'Wow, and you call ME evil',     small: '(pretty pleaseeee)' },
+    { title: 'Now you pulling my leg Meri Jaan', small: '' },
+    { title: 'Dude...nah',                       small: 'you seeing this gift lock in' },
+  ],
+
+  // ----- The gift page -----
+  giftTitle: 'Happy Birthdayyyyy',
+
+  // ----- What the browser tab says on each page -----
+  tabTitles: {
+    page1: 'For Nusaiba 💜',
+    page2: 'Are you sure? 🥺',
+    page3: 'Happy Birthday Nusaiba 🎂',
+  },
+  note: 'Happy Birthday, Nusaiba Baby! Soft colors yet such a strong and beautiful soul. A laughter so addictive that I hear it with every text. Kisses',
+
+
+  // ----- Yes / No buttons (sizes in pixels) -----
+  yesStartSize:  70,    // Yes button size at the start
+  yesGrowPerNo:  34,    // how much bigger Yes gets after each "no"
+  yesMaxSize:   250,    // Yes never gets bigger than this
+  noShrinkPerNo:  9,    // how much smaller No gets after each "no"
+  noMinSize:     44,    // No never gets smaller than this
+
+  // ----- 3D bouquet -----
+  spinSpeed: 0.006,                           // how fast it turns by itself
+  wrapLetters: 'happybirthdaynusaiba*',       // letters printed on the wrapping paper
+  shadingCharacters: '.,-~:;=!*#$@',          // darkest → brightest
+};
+
+
+// =====================================================================
+//  COLOURS  —  [red, green, blue], each 0–255
+// =====================================================================
+const COLORS = {
+  violet:     [150,  95, 255],   violetDeep: [ 95,  45, 200],
+  pink:       [255, 120, 190],   pinkDeep:   [220,  60, 140],
+  lilac:      [205, 150, 255],   lilacDeep:  [150,  90, 230],
+  lilyBase:   [255,  80, 160],   lilyTip:    [255, 250, 255],
+  gold:       [255, 205,  90],
+  stem:       [ 80, 205, 120],
+  wrap:       [215, 190, 255],   wrapDark:   [150, 110, 225],
+  ribbon:     [130,  60, 230],
+  sparkle:    [255, 255, 255],
+};
+
+
+// =====================================================================
+//  THE BOUQUET  —  one line per flower
+//    type:  'rose', 'peony' or 'lily'
+//    at:    [left(-)/right(+),  down(-)/up(+),  back(-)/front(+)]
+//    size:  how big the flower is
+//    color / deep:  outer colour / inner colour   (lilies ignore these)
+// =====================================================================
+const FLOWERS = [
+  { type: 'peony', at: [ 0.00, 0.42,  0.18], size: 0.36, color: COLORS.pink,   deep: COLORS.pinkDeep   },
+  { type: 'rose',  at: [-0.44, 0.26,  0.26], size: 0.23, color: COLORS.violet, deep: COLORS.violetDeep },
+  { type: 'rose',  at: [ 0.44, 0.30,  0.20], size: 0.23, color: COLORS.violet, deep: COLORS.violetDeep },
+  { type: 'peony', at: [-0.30, 0.16, -0.36], size: 0.31, color: COLORS.lilac,  deep: COLORS.lilacDeep  },
+  { type: 'peony', at: [ 0.36, 0.13, -0.30], size: 0.29, color: COLORS.pink,   deep: COLORS.pinkDeep   },
+  { type: 'rose',  at: [ 0.00, 0.10,  0.52], size: 0.24, color: COLORS.violet, deep: COLORS.violetDeep },
+  { type: 'rose',  at: [ 0.06, 0.56, -0.36], size: 0.21, color: COLORS.lilac,  deep: COLORS.lilacDeep  },
+  { type: 'rose',  at: [-0.58,-0.02, -0.04], size: 0.19, color: COLORS.pink,   deep: COLORS.pinkDeep   },
+  { type: 'rose',  at: [ 0.60, 0.00,  0.06], size: 0.19, color: COLORS.lilac,  deep: COLORS.lilacDeep  },
+  { type: 'lily',  at: [-0.60, 0.56,  0.02], size: 0.30 },
+  { type: 'lily',  at: [ 0.62, 0.60,  0.06], size: 0.30 },
+  { type: 'lily',  at: [ 0.00, 0.86,  0.04], size: 0.30 },
+  { type: 'lily',  at: [-0.12, 0.66, -0.50], size: 0.28 },
+];
+</script>
+
+<script>
+// =====================================================================
+//  FIREWORKS  —  rockets fly up from the bottom and burst into sparks
+//
+//  Used by game.js:
+//    Fireworks.start()                      turn fireworks on
+//    Fireworks.launch(x, y, shape, colors)  burst at screen point x, y
+//       shape:  'sphere', 'ring', 'willow', 'crackle' or 'heart'
+// =====================================================================
+
+const Fireworks = (() => {
+
+  const canvas = document.getElementById('fireworks');
+  const ctx = canvas.getContext('2d');
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Colour pairs for the bursts: [main colour, second colour]
+  const PALETTES = [
+    ['#a77bff', '#e2d0f6'],   // purple
+    ['#ff6fae', '#ffd1e3'],   // pink
+    ['#8f5bff', '#ffffff'],   // violet + white
+    ['#ffc94d', '#fff1c2'],   // gold
+    ['#5ad1ff', '#d9c2ff'],   // sky blue
+  ];
+
+  let width, height, pixelRatio, size;
+  let rockets = [];
+  let sparks = [];
+  let running = false;
+
+  // ----- keep the canvas the size of the screen -----
+  function resize() {
+    pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
+    width = innerWidth;
+    height = innerHeight;
+    canvas.width = width * pixelRatio;
+    canvas.height = height * pixelRatio;
+    size = Math.max(0.65, Math.min(width, height) / 700) * pixelRatio;   // bigger screens = bigger bursts
+  }
+  resize();
+  addEventListener('resize', resize);
+
+  const pick = list => list[Math.floor(Math.random() * list.length)];
+
+  // ----- send a rocket up; it bursts at (x, y) -----
+  function launch(x, y, shape, colors) {
+    if (reducedMotion) return;
+    const gravity = 0.06 * size;
+    const climb = Math.max(60, height - y) * pixelRatio;
+    rockets.push({
+      x: x * pixelRatio,
+      y: height * pixelRatio,
+      speedX: (Math.random() - 0.5) * 0.5 * size,
+      speedY: -Math.sqrt(2 * gravity * climb),
+      gravity,
+      shape: shape || pick(['sphere', 'sphere', 'ring', 'willow', 'crackle']),
+      colors: colors || pick(PALETTES),
+    });
+  }
+
+  // ----- the explosion: lots of sparks flying outwards -----
+  function burst(x, y, shape, colors) {
+    if (sparks.length > 2500) return;   // keeps phones smooth
+    const count = shape === 'ring' ? 64 : shape === 'heart' ? 72 : 90;
+
+    for (let i = 0; i < count; i++) {
+      const angle = (Math.PI * 2 * i) / count;
+      let speedX, speedY;
+
+      if (shape === 'heart') {
+        speedX = 16 * Math.sin(angle) ** 3 * 0.26 * size;
+        speedY = -(13 * Math.cos(angle) - 5 * Math.cos(2 * angle) - 2 * Math.cos(3 * angle) - Math.cos(4 * angle)) * 0.26 * size;
+      } else {
+        const speed = (shape === 'ring' ? 4.4 : shape === 'willow' ? 1.2 + Math.random() * 3 : 1 + Math.random() * 4.4) * size;
+        speedX = Math.cos(angle) * speed;
+        speedY = Math.sin(angle) * speed;
+      }
+
+      sparks.push({
+        x, y, speedX, speedY,
+        life: 1,
+        fade: shape === 'willow' ? 0.007 : 0.012 + Math.random() * 0.01,
+        color: shape === 'willow' ? '#ffd98a' : colors[i % 2],
+        radius: 2 * pixelRatio,
+        gravity: shape === 'willow' ? 0.022 : 0.035,
+        flicker: shape === 'crackle',
+      });
+    }
+  }
+
+  // ----- every frame: move everything and draw it -----
+  function frame() {
+    // rockets going up
+    for (let i = rockets.length - 1; i >= 0; i--) {
+      const r = rockets[i];
+      r.speedY += r.gravity;
+      r.x += r.speedX;
+      r.y += r.speedY;
+      sparks.push({ x: r.x, y: r.y, speedX: 0, speedY: 0.4, life: 0.7, fade: 0.05, color: '#ffe7b0', radius: 1.4 * pixelRatio, gravity: 0 });
+      if (r.speedY >= -0.3) {            // reached the top → boom
+        rockets.splice(i, 1);
+        burst(r.x, r.y, r.shape, r.colors);
+      }
+    }
+
+    // fade the last frame a little (this makes the trails)
+    ctx.globalCompositeOperation = 'destination-out';
+    ctx.fillStyle = 'rgba(0,0,0,0.15)';
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.globalCompositeOperation = 'lighter';
+
+    // sparks falling
+    for (let i = sparks.length - 1; i >= 0; i--) {
+      const s = sparks[i];
+      s.speedX *= 0.982;
+      s.speedY = s.speedY * 0.982 + s.gravity * size;
+      s.x += s.speedX;
+      s.y += s.speedY;
+      s.life -= s.fade;
+      if (s.life <= 0) { sparks.splice(i, 1); continue; }
+
+      ctx.globalAlpha = s.flicker && Math.random() < 0.5 ? s.life * 0.15 : s.life;
+      ctx.fillStyle = s.color;
+      ctx.beginPath();
+      ctx.arc(s.x, s.y, s.radius * (0.4 + 0.6 * s.life), 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+
+    requestAnimationFrame(frame);
+  }
+
+  function start() {
+    if (running || reducedMotion) return;
+    running = true;
+    requestAnimationFrame(frame);
+  }
+
+  return { start, launch, PALETTES };
+})();
+</script>
+
+<script>
+// =====================================================================
+//  3D BOUQUET  —  a real 3D bouquet, drawn with glowing letters
+//
+//  How it works:
+//   1. SHAPES   every flower, leaf, stem and the wrapping paper is turned
+//               into thousands of little 3D points
+//   2. DRAWING  each frame the points are spun around, and the screen is
+//               split into a grid of letter-cells. Each cell shows the
+//               point closest to you, as a letter: light letters for
+//               shadow ( . , - ) and heavy letters for light ( # $ @ )
+//   3. DRAG     dragging spins it; letting go lets it keep turning
+//
+//  Used by game.js:
+//    Bouquet.start(whenDone)   build + show it; whenDone runs once it's grown
+//    Bouquet.wasDragged()      true right after a drag (so a drag isn't a tap)
+//
+//  Colours, flower list and look settings are in settings.js
+// =====================================================================
+
+const Bouquet = (() => {
+
+  const canvas = document.getElementById('art');
+  const ctx = canvas.getContext('2d');
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const GLITCH = '!@#$%&*+=?<>/\\|~^0123456789';
+
+
+  // ---------------- small 3D maths helpers ----------------
+  const add       = (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
+  const subtract  = (a, b) => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
+  const times     = (a, k) => [a[0] * k, a[1] * k, a[2] * k];
+  const cross     = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+  const normalize = a => { const l = Math.hypot(a[0], a[1], a[2]) || 1; return [a[0] / l, a[1] / l, a[2] / l]; };
+  const blend     = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
+  const TWO_PI = Math.PI * 2;
+
+
+  // =================================================================
+  //  1. SHAPES
+  // =================================================================
+  let points = [];
+
+  // Turns a surface into points. shape(u, v) gives a 3D spot for u, v between 0 and 1.
+  function addSurface(shape, stepsU, stepsV, colorAt, tag) {
+    const tiny = 0.001;
+    for (let i = 0; i < stepsU; i++) {
+      for (let j = 0; j < stepsV; j++) {
+        const u = Math.min(1, (i + Math.random() * 0.7) / stepsU);
+        const v = Math.min(1, (j + Math.random() * 0.7) / stepsV);
+        const pos = shape(u, v);
+        const normal = normalize(cross(subtract(shape(u + tiny, v), pos), subtract(shape(u, v + tiny), pos)));
+        points.push({ pos, normal, color: colorAt(u, v), ...tag });
+      }
+    }
+  }
+
+  // A thin straight line of points (stems, stamens, ribbon tails)
+  function addLine(from, to, count, color, tag) {
+    for (let i = 0; i < count; i++) {
+      const along = i / (count - 1);
+      points.push({ pos: blend(from, to, along), color, flat: true, along, ...tag });
+    }
+  }
+
+  // ----- one flower -----
+  function addFlower(flower, index) {
+    const s = flower.size;
+
+    // each flower faces outwards from the middle of the bouquet
+    const facing = normalize(subtract(flower.at, [0, -0.7, 0]));
+    const helper = Math.abs(facing[1]) < 0.9 ? [0, 1, 0] : [1, 0, 0];
+    const across = normalize(cross(helper, facing));
+    const up = cross(facing, across);
+    const toWorld = p => add(add(times(across, p[0]), times(up, p[1])), times(facing, p[2]));
+
+    const tag = { flower: index };
+    const surface = (shape, a, b, colorAt) => addSurface((u, v) => toWorld(shape(u, v)), a, b, colorAt, tag);
+
+    if (flower.type === 'rose') {
+      // a cup with swirled petals
+      surface(
+        (u, v) => {
+          const a = u * 1.9, t = v * TWO_PI, bump = 1 + 0.1 * Math.sin(5 * t + a * 8);
+          return [s * Math.sin(a) * Math.cos(t) * bump, s * Math.sin(a) * Math.sin(t) * bump, s * Math.cos(a) * 0.8];
+        },
+        Math.round(80 * s), Math.round(260 * s),
+        (u, v) => blend(flower.deep, flower.color, Math.min(1, u * 1.3)).map(c => c * (0.72 + 0.28 * Math.sin(v * 18.85 + u * 16)))
+      );
+    }
+
+    if (flower.type === 'peony') {
+      // a big fluffy ball of ruffled petals
+      surface(
+        (u, v) => {
+          const a = u * 1.85, t = v * TWO_PI, ruffle = 1 + 0.17 * Math.abs(Math.sin(7 * t + a * 3)) * Math.sin(a * 2.4);
+          return [s * Math.sin(a) * Math.cos(t) * ruffle, s * Math.sin(a) * Math.sin(t) * ruffle, s * Math.cos(a) * 0.62];
+        },
+        Math.round(85 * s), Math.round(280 * s),
+        (u, v) => blend(flower.deep, flower.color, Math.min(1, u * 1.5)).map(c => c * (0.8 + 0.2 * Math.abs(Math.sin(v * 44 + u * 9))))
+      );
+    }
+
+    if (flower.type === 'lily') {
+      // six long petals curling outwards, plus stamens
+      for (let k = 0; k < 6; k++) {
+        const angle = (k * Math.PI) / 3, ca = Math.cos(angle), sa = Math.sin(angle);
+        surface(
+          (l, w) => {
+            const out = s * 1.4 * l;
+            const width = s * 0.36 * Math.pow(Math.sin(Math.PI * Math.min(l, 1)), 0.8) * (w * 2 - 1);
+            const lift = s * (1.25 * l - 1.15 * l * l);
+            return [ca * out - sa * width, sa * out + ca * width, lift];
+          },
+          Math.round(110 * s), Math.round(30 * s),
+          (l, w) => {
+            const spot = l > 0.15 && l < 0.5 && Math.abs(Math.sin(l * 40 + w * 9)) > 0.92;
+            return spot ? COLORS.pinkDeep : blend(COLORS.lilyBase, COLORS.lilyTip, Math.min(1, l * 1.5));
+          }
+        );
+        const tip = toWorld([Math.cos(angle + 0.5) * s * 0.45, Math.sin(angle + 0.5) * s * 0.45, s * 0.9]);
+        addLine([0, 0, 0], tip, 12, COLORS.stem, tag);
+        addLine(tip, add(tip, times(normalize(tip), 0.02)), 3, COLORS.gold, tag);
+      }
+    }
+  }
+
+  // ----- wrapping paper (a cone), ribbon and bow -----
+  function addWrap() {
+    addSurface(
+      (u, v) => {
+        const y = -1.15 + u * 1.03, t = v * TWO_PI, r = 0.62 * u + 0.05 * u * u * Math.sin(9 * t);
+        return [r * Math.cos(t), y, r * Math.sin(t)];
+      },
+      70, 230,
+      (u, v) => {
+        const y = -1.15 + u * 1.03;
+        if (y > -0.64 && y < -0.55) return COLORS.ribbon;
+        return blend(COLORS.wrapDark, COLORS.wrap, u).map(c => c * (0.85 + 0.15 * Math.sin(v * 56)));
+      },
+      { wrap: true }
+    );
+    // bow on the front
+    const bowY = -0.5, bowZ = 0.62 * ((bowY + 1.15) / 1.03) + 0.05;
+    for (const side of [-1, 1]) {
+      addSurface(
+        (u, v) => { const t = v * TWO_PI, r = 0.055 + 0.025 * u; return [side * (0.1 + r * 1.6 * Math.cos(t)), bowY + r * Math.sin(t), bowZ]; },
+        4, 80, () => COLORS.ribbon, { wrap: true }
+      );
+      addLine([0, bowY, bowZ], [side * 0.1, bowY - 0.25, bowZ * 0.7], 40, COLORS.ribbon, { wrap: true });
+    }
+  }
+
+  // ----- stems: from inside the wrapping up to each flower -----
+  function addStems() {
+    const gather = [0, -0.95, 0];
+    FLOWERS.forEach(f => addLine(gather, f.at, 70, COLORS.stem, { stem: true }));
+  }
+
+  // ----- leaves around the edge -----
+  function addLeaves() {
+    for (let k = 0; k < 8; k++) {
+      const angle = k * Math.PI / 4 + 0.3;
+      const start = [0.5 * Math.cos(angle), -0.18, 0.5 * Math.sin(angle)];
+      const out = normalize([Math.cos(angle), 0.45, Math.sin(angle)]);
+      const side = normalize(cross(out, [0, 1, 0]));
+      addSurface(
+        (l, w) => add(add(add(start, times(out, 0.42 * l)), times(side, (w * 2 - 1) * 0.11 * Math.sin(Math.PI * l))), [0, -0.18 * l * l, 0]),
+        34, 10, () => COLORS.stem, { leaf: true }
+      );
+    }
+  }
+
+  // ----- tiny white sparkles between the flowers -----
+  function addSparkles() {
+    for (let i = 0; i < 260; i++) {
+      const t = Math.random() * TWO_PI, r = 0.15 + Math.random() * 0.62, y = -0.05 + Math.random() * 0.8;
+      points.push({ pos: [r * Math.cos(t), y, r * Math.sin(t)], color: Math.random() < 0.5 ? COLORS.sparkle : COLORS.lilac, flat: true, sparkle: true });
+    }
+  }
+
+  function buildBouquet() {
+    points = [];
+    FLOWERS.forEach(addFlower);
+    addStems();
+    addLeaves();
+    addWrap();
+    addSparkles();
+  }
+
+
+  // =================================================================
+  //  2. DRAWING
+  // =================================================================
+  let cols, rows, cellW, cellH, unit, pixelRatio, canvasW, canvasH;
+  let nearest, owner, glitching;
+  let startedAt = 0, finished = false, onFinished = null, frameId = 0;
+  let yaw = 0.5, tilt = 0.2, spin = 0.006;
+
+  // Split the canvas into letter-cells
+  function setupGrid() {
+    const w = document.getElementById('stage').getBoundingClientRect().width;
+    pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
+    cols  = Math.max(62, Math.min(100, Math.round(w / 5.3)));   // more columns = finer detail
+    cellW = w / cols;
+    cellH = cellW * 1.18;
+    rows  = Math.round((w * 1.12) / cellH);
+    canvasW = w;
+    canvasH = rows * cellH;
+    canvas.width  = Math.round(canvasW * pixelRatio);
+    canvas.height = Math.round(canvasH * pixelRatio);
+    canvas.style.height = canvasH + 'px';
+    unit = Math.min(canvasH * 0.92 / 2.2, canvasW * 0.94 / 2.1);    // pixels per 3D unit (bigger = bigger bouquet)
+    nearest   = new Float32Array(cols * rows);
+    owner     = new Int32Array(cols * rows);
+    glitching = new Uint8Array(cols * rows);
+  }
+
+  // When does each part appear? (time in seconds since she pressed yes)
+  let px, py, pz, pGlitch;
+  const bloomEase = a => 1 + 2.6 * Math.pow(a - 1, 3) + 1.6 * Math.pow(a - 1, 2);   // grows with a small bounce
+  function place(p, time) {
+    pGlitch = false;
+    if (p.flower !== undefined) {
+      const f = FLOWERS[p.flower], grow = (time - f.startTime) / 0.9;
+      if (grow <= 0) return false;
+      const k = grow < 1 ? bloomEase(grow) : 1;
+      px = f.at[0] + p.pos[0] * k; py = f.at[1] + p.pos[1] * k; pz = f.at[2] + p.pos[2] * k;
+      pGlitch = grow < 0.35;
+      return true;
+    }
+    if (p.wrap    && (p.pos[1] + 1.15) / 1.1 > time * 0.9) return false;         // 0–1.2 s  wrapping paper
+    if (p.stem    && p.along > (time - 0.9) * 0.9) return false;                 // 0.9–2 s  stems grow up
+    if (p.leaf    && time < 1.7) return false;                                   // 1.7 s  leaves
+    if (p.sparkle && time < 4.2) return false;                                   // 4.2 s  sparkles
+    px = p.pos[0]; py = p.pos[1]; pz = p.pos[2];
+    return true;
+  }
+
+  const LIGHT = normalize([-0.35, 0.55, 0.8]);   // where the light comes from
+
+  function frame(now) {
+    const time = (now - startedAt) / 1000;
+    if (!dragging && !reducedMotion) {
+      yaw += spin;
+      spin += (SETTINGS.spinSpeed - spin) * 0.02;   // slowly return to normal speed after a flick
+    }
+    const cosY = Math.cos(yaw), sinY = Math.sin(yaw), cosT = Math.cos(tilt), sinT = Math.sin(tilt);
+    const eye = 6;   // camera distance (smaller = stronger 3D)
+
+    // --- find the closest point for every letter-cell ---
+    nearest.fill(-1e9);
+    owner.fill(-1);
+    for (let i = 0; i < points.length; i++) {
+      if (!place(points[i], time)) continue;
+      const x1 = px * cosY + pz * sinY, z1 = -px * sinY + pz * cosY;     // spin around
+      const y2 = py * cosT - z1 * sinT,  z2 = py * sinT + z1 * cosT;     // tilt
+      const perspective = eye / (eye - z2);
+      const sx = canvasW / 2 + x1 * perspective * unit;
+      const sy = canvasH * 0.52 - y2 * perspective * unit;
+      const col = Math.floor(sx / cellW), row = Math.floor(sy / cellH);
+      if (col < 0 || row < 0 || col >= cols || row >= rows) continue;
+      const cell = row * cols + col;
+      if (z2 > nearest[cell]) { nearest[cell] = z2; owner[cell] = i; glitching[cell] = pGlitch ? 1 : 0; }
+    }
+
+    // --- wipe the last frame ---
+    ctx.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
+    ctx.clearRect(0, 0, canvasW, canvasH);
+
+    // --- draw the letters ---
+    ctx.font = `700 ${(cellH * 1.04).toFixed(1)}px "Space Mono", monospace`;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    const ramp = SETTINGS.shadingCharacters;
+
+    for (let cell = 0; cell < owner.length; cell++) {
+      const i = owner[cell];
+      if (i < 0) continue;
+      const p = points[i];
+
+      // brightness: how much this bit faces the light (0 = dark, 1 = bright)
+      let light = 0.75;
+      if (!p.flat) {
+        const n = p.normal;
+        const nx = n[0] * cosY + n[2] * sinY, nz1 = -n[0] * sinY + n[2] * cosY;
+        const ny = n[1] * cosT - nz1 * sinT, nz = n[1] * sinT + nz1 * cosT;
+        const d = nx * LIGHT[0] + ny * LIGHT[1] + nz * LIGHT[2];
+        light = 0.16 + 0.84 * (d < 0 ? -d * 0.75 : d);
+      }
+
+      const shade = 0.35 + 0.85 * light;
+      const r = Math.min(255, p.color[0] * shade) | 0;
+      const g = Math.min(255, p.color[1] * shade) | 0;
+      const b = Math.min(255, p.color[2] * shade) | 0;
+
+      let letter = ramp[Math.min(ramp.length - 1, Math.floor(light * ramp.length))];
+      if (p.wrap && light > 0.35) letter = SETTINGS.wrapLetters[cell % SETTINGS.wrapLetters.length];
+
+      const row = Math.floor(cell / cols), col = cell % cols;
+      const x = col * cellW, y = row * cellH;
+
+      // soft colour block behind the letter
+      ctx.fillStyle = `rgb(${r},${g},${b})`;
+      ctx.globalAlpha = 0.16;
+      ctx.fillRect(x, y, cellW, cellH);
+      ctx.globalAlpha = 1;
+
+      // the letter itself (white and scrambled while a flower is popping open)
+      if (glitching[cell]) { letter = GLITCH[Math.floor(Math.random() * GLITCH.length)]; ctx.fillStyle = '#fff'; }
+      ctx.fillText(letter, x + cellW / 2, y + cellH / 2);
+    }
+
+    // tell game.js once the last flower has bloomed
+    if (!finished && time > FLOWERS[FLOWERS.length - 1].startTime + 1.2) {
+      finished = true;
+      if (onFinished) onFinished();
+    }
+    frameId = requestAnimationFrame(frame);
+  }
+
+
+  // =================================================================
+  //  3. DRAG TO SPIN
+  // =================================================================
+  let dragging = null, justDragged = false;
+
+  canvas.addEventListener('pointerdown', e => {
+    dragging = { startX: e.clientX, startY: e.clientY, lastX: e.clientX, yaw, tilt, moved: 0 };
+    canvas.setPointerCapture(e.pointerId);
+  });
+  canvas.addEventListener('pointermove', e => {
+    if (!dragging) return;
+    const dx = e.clientX - dragging.startX, dy = e.clientY - dragging.startY;
+    dragging.moved = Math.max(dragging.moved, Math.hypot(dx, dy));
+    yaw  = dragging.yaw + dx * 0.012;                                    // left/right = spin
+    tilt = Math.max(-0.45, Math.min(0.75, dragging.tilt + dy * 0.006));   // up/down = tilt
+    spin = (e.clientX - dragging.lastX) * 0.003;                          // flick speed
+    dragging.lastX = e.clientX;
+  });
+  const stopDrag = () => { if (dragging && dragging.moved > 6) justDragged = true; dragging = null; };
+  canvas.addEventListener('pointerup', stopDrag);
+  canvas.addEventListener('pointercancel', stopDrag);
+
+
+  // =================================================================
+  //  START
+  // =================================================================
+  function start(whenDone) {
+    cancelAnimationFrame(frameId);
+    if (!points.length) buildBouquet();
+    FLOWERS.forEach((f, i) => { f.startTime = 1.9 + i * 0.16; });   // flowers bloom one after another
+    setupGrid();
+    finished = false;
+    onFinished = whenDone;
+    startedAt = performance.now() - (reducedMotion ? 20000 : 0);
+    frameId = requestAnimationFrame(frame);
+  }
+
+  function wasDragged() {
+    const answer = justDragged;
+    justDragged = false;
+    return answer;
+  }
+
+  return { start, wasDragged };
+})();
+</script>
+
+<script>
+// =====================================================================
+//  GAME  —  the three pages, the yes/no buttons, and what happens on "yes"
+//  (all the words and numbers it uses are in settings.js)
+// =====================================================================
+
+const $ = id => document.getElementById(id);
+
+
+// ---------- 1. Put the words from settings.js on the page ----------
+$('hey').textContent = `Hey ${SETTINGS.name}!!!`;
+$('giftTitle').textContent = SETTINGS.giftTitle;
+
+
+// ---------- 2. Your own cat clips or pictures (if you added any) ----------
+// Videos become a silent, looping clip that plays inline on phones; pictures stay pictures.
+function makeMedia(file) {
+  const isVideo = /\.(mp4|webm|mov|m4v)$/i.test(file);
+  const el = document.createElement(isVideo ? 'video' : 'img');
+  if (isVideo) {
+    Object.assign(el, { muted: true, loop: true, autoplay: true, playsInline: true, preload: 'auto' });
+    el.setAttribute('muted', '');          // phones only autoplay videos that are muted
+    el.setAttribute('playsinline', '');    // iPhone: play in the page, not full screen
+  }
+  el.src = file;
+  el.className = 'cat-picture' + (SETTINGS.blendWhiteBackground ? ' blend' : '');
+  el.style.borderRadius = SETTINGS.catCorners + 'px';
+  el.setAttribute('aria-label', 'A cat');
+  return el;
+}
+if (SETTINGS.catPictures.hey) {
+  $('cat1').replaceWith(makeMedia(SETTINGS.catPictures.hey));
+}
+let cat2File = '';
+function updateCat2() {
+  const file = noCount > 1 ? (SETTINGS.catPictures.plead || SETTINGS.catPictures.sure) : SETTINGS.catPictures.sure;
+  $('cat2').style.display = file ? 'none' : '';
+  if (file !== cat2File) {                 // only swap when the clip actually changes
+    cat2File = file;
+    $('cat2media').replaceChildren(...(file ? [makeMedia(file)] : []));
+  }
+  const clip = $('cat2media').querySelector('video');
+  if (clip) { clip.currentTime = 0; clip.play().catch(() => {}); }   // restart the clip each time
+  $('cat2').classList.toggle('begging', noCount > 1);   // drawn cat: big begging eyes after the 1st no
+}
+
+
+// ---------- 3. Switching pages ----------
+function showPage(id) {
+  document.querySelectorAll('.page').forEach(page => page.classList.toggle('on', page.id === id));
+  document.body.classList.toggle('night', id === 'page3');   // dark sky on the gift page
+  $('themeColor').content = id === 'page3' ? '#08061c' : '#f4ecfd';   // phone's top bar matches the page
+  document.title = SETTINGS.tabTitles[id];                              // browser tab title
+  scrollTo(0, 0);
+}
+
+
+// ---------- 4. Yes gets bigger, No gets smaller ----------
+let noCount = 0;
+let yesGrowth = 0;
+
+function growYes(amount) {
+  yesGrowth += amount;
+  const yesSize = Math.min(SETTINGS.yesStartSize + yesGrowth * SETTINGS.yesGrowPerNo, innerWidth * 0.62, SETTINGS.yesMaxSize);
+  const noSize  = Math.max(SETTINGS.yesStartSize - noCount * SETTINGS.noShrinkPerNo, SETTINGS.noMinSize);
+  $('yesBtn').style.width = $('yesBtn').style.height = yesSize + 'px';
+  $('noBtn').style.width  = $('noBtn').style.height  = noSize + 'px';
+}
+
+
+// ---------- 5. She presses "no" ----------
+$('noBtn').addEventListener('click', event => {
+  if (runningAway) return dodge(event);
+
+  noCount++;
+  const message = SETTINGS.noMessages[Math.min(noCount, SETTINGS.noMessages.length) - 1];
+  $('sureTitle').textContent = message.title;
+  $('sureSmall').textContent = message.small;
+  $('sureSmall').hidden = !message.small;
+  updateCat2();
+  growYes(1);
+  showPage('page2');
+});
+
+// the back arrow on page 2
+$('backBtn').addEventListener('click', () => {
+  showPage('page1');
+  if (noCount >= SETTINGS.noMessages.length) requestAnimationFrame(startRunningAway);
+});
+
+
+// ---------- 6. After the last message, No runs away ----------
+const noChoice = $('noChoice');
+let runningAway = false;
+
+function startRunningAway() {
+  if (runningAway) return;
+  runningAway = true;
+  const box = noChoice.getBoundingClientRect();
+  noChoice.style.left = box.left + 'px';
+  noChoice.style.top = box.top + 'px';
+  noChoice.classList.add('running');
+}
+
+function dodge(event) {
+  if (!runningAway) return;
+  if (event && event.cancelable) event.preventDefault();
+  const me = noChoice.getBoundingClientRect();
+  const yes = $('yesBtn').getBoundingClientRect();
+  let x, y, tries = 0;
+  do {   // pick a random spot that isn't on top of the Yes button
+    x = 12 + Math.random() * (innerWidth - me.width - 24);
+    y = 12 + Math.random() * (innerHeight - me.height - 24);
+    tries++;
+  } while (tries < 30 && x < yes.right + 16 && x + me.width > yes.left - 16 && y < yes.bottom + 16 && y + me.height > yes.top - 16);
+  noChoice.style.left = x + 'px';
+  noChoice.style.top = y + 'px';
+  growYes(0.35);   // Yes grows a little every time No escapes
+}
+noChoice.addEventListener('pointerenter', dodge);
+noChoice.addEventListener('pointerdown', dodge);
+noChoice.addEventListener('touchstart', dodge, { passive: false });
+
+
+// ---------- 7. She presses "yes" → the gift ----------
+let moreFireworks = 0;
+let typing = 0;
+
+$('yesBtn').addEventListener('click', () => {
+  showPage('page3');
+  startGift();
+});
+$('againBtn').addEventListener('click', startGift);
+
+function startGift() {
+  Fireworks.start();
+
+  // three opening fireworks
+  setTimeout(() => Fireworks.launch(innerWidth * 0.25, innerHeight * 0.30, 'sphere'), 300);
+  setTimeout(() => Fireworks.launch(innerWidth * 0.75, innerHeight * 0.25, 'ring'),   750);
+  setTimeout(() => Fireworks.launch(innerWidth * 0.50, innerHeight * 0.15, 'willow'), 1200);
+
+  // then one every 1.5 seconds
+  clearInterval(moreFireworks);
+  moreFireworks = setInterval(() => {
+    if (!document.hidden) Fireworks.launch(innerWidth * (0.08 + Math.random() * 0.84), innerHeight * (0.08 + Math.random() * 0.3));
+  }, 1500);
+
+  // grow the bouquet; when it's done, type the note and fire two hearts
+  $('note').textContent = '';
+  clearInterval(typing);
+  Bouquet.start(() => {
+    typeNote();
+    Fireworks.launch(innerWidth * 0.28, innerHeight * 0.2, 'heart', Fireworks.PALETTES[1]);
+    Fireworks.launch(innerWidth * 0.72, innerHeight * 0.2, 'heart', Fireworks.PALETTES[0]);
+  });
+}
+
+function typeNote() {
+  let letters = 0;
+  typing = setInterval(() => {
+    letters++;
+    $('note').textContent = SETTINGS.note.slice(0, letters);
+    if (letters >= SETTINGS.note.length) clearInterval(typing);
+  }, 45);
+}
+
+// tapping anywhere on the gift page launches a firework (but not after a drag)
+document.addEventListener('click', event => {
+  if (Bouquet.wasDragged()) return;
+  if (document.body.classList.contains('night') && !event.target.closest('button')) {
+    Fireworks.launch(event.clientX, event.clientY);
+  }
+});
+</script>
+
+</body>
+</html>
